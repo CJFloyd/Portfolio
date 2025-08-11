@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Login | Daily Grind & Co.</title>
+  <link rel="stylesheet" href="login style.css" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body class="login-background">
+
+  <div class="login-wrapper">
+    <img src="LOGO.png" alt="Daily Grind & Co. Logo" class="login-logo" />
+
+    <main class="login-section">
+      <h2>Welcome to Daily Grind & Co.</h2>
+
+      <!-- 🔐 Login Form -->
+      <form id="loginForm">
+        <label for="email">Email</label>
+        <input type="email" id="email" required>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" required>
+
+        <label for="role">Login as</label>
+        <select id="role" required>
+          <option value="" disabled selected>Select role</option>
+          <option value="user">User</option>
+          <option value="staff">Staff</option>
+          <option value="admin">Admin</option>
+        </select>
+
+        <button type="submit" class="Reservebtn">Login</button>
+        <p style="text-align: center; margin-top: 10px;">
+          Don’t have an account? <a href="#" onclick="toggleForms()">Sign up</a>
+        </p>
+      </form>
+
+      <!-- ✍️ Sign-Up Form (hidden by default) -->
+      <form id="signupForm" style="display: none; margin-top: 35px;">
+        <h3 style="margin-bottom: 10px;">Create New Account</h3>
+
+        <label for="signupEmail">Email</label>
+        <input type="email" id="signupEmail" required>
+
+        <label for="signupPassword">Password</label>
+        <input type="password" id="signupPassword" required>
+
+        <label for="signupRole">Register as</label>
+        <select id="signupRole" required>
+          <option value="" disabled selected>Select role</option>
+          <option value="user">User</option>
+          <option value="staff">Staff</option>
+        </select>
+
+        <button type="button" class="Reservebtn" onclick="handleSignup()">Sign Up</button>
+        <p style="text-align: center; margin-top: 10px;">
+          Already have an account? <a href="#" onclick="toggleForms()">Back to login</a>
+        </p>
+      </form>
+    </main>
+  </div>
+
+  <a href="support.html" class="support-icon" title="Need Help?">
+    <span class="material-icons">help_outline</span>
+  </a>
+
+  <script src="login.js"></script>
+</body>
+</html>

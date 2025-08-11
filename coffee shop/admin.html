@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Admin Dashboard | Daily Grind & Co.</title>
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body class="admin-body">
+
+ <header class="admin-header">
+  <img src="LOGO.png" alt="Logo" class="admin-logo" />
+  <h1>Admin Panel</h1>
+  <button id="logoutBtn" class="logout-btn">Logout</button>
+</header>
+
+  <nav class="admin-nav">
+    <button class="tab-btn active" data-tab="accounts">User Management</button>
+    <button class="tab-btn" data-tab="content">Edit Homepage</button>
+    <button class="tab-btn" data-tab="reservations">Edit Seat Reservation</button>
+    <button class="tab-btn" data-tab="takeout">Edit Take-Out Menu</button>
+  </nav>
+
+  <main class="admin-main">
+    <section id="accounts" class="tab-content active">
+      <h2>Manage Accounts</h2>
+      <table class="admin-table">
+        <thead>
+          <tr>
+            <th>Email</th>
+            <th>Role</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="accountTableBody">
+          <!-- Accounts will be loaded here dynamically -->
+        </tbody>
+      </table>
+    </section>
+
+    <section id="content" class="tab-content">
+      <h2>Edit Homepage Content</h2>
+      <textarea id="homepageContent" rows="8" placeholder="Edit welcome text, specials, or announcements..."></textarea>
+      <button class="admin-save-btn">Save Changes</button>
+    </section>
+
+   <section id="reservations" class="tab-content">
+  <h2>Manage Seat Reservations</h2>
+
+  <div id="seatGallery" class="seat-grid">
+    <!-- Dynamically populated with seat cards -->
+  </div>
+
+  <h3>Add New Seat</h3>
+  <input type="text" id="seatNumber" placeholder="Seat Number (e.g. A1)" />
+  <input type="text" id="seatImage" placeholder="Image URL for seat photo" />
+  <select id="seatStatus">
+    <option value="available">Available</option>
+    <option value="reserved">Reserved</option>
+    <option value="fully-booked">Fully Booked</option>
+  </select>
+  <button class="admin-save-btn" onclick="addSeat()">Add Seat</button>
+</section>
+
+   <section id="takeout" class="tab-content">
+  <h2>Edit Take-Out Menu</h2>
+  
+  <table class="admin-table">
+    <thead>
+      <tr>
+        <th>Product</th>
+        <th>Price (₱)</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="takeoutTableBody">
+      <!-- Rendered by JavaScript -->
+    </tbody>
+  </table>
+
+  <h3>Add New Product</h3>
+  <input type="text" id="newProductName" placeholder="Product name" />
+  <input type="number" id="newProductPrice" placeholder="Price" />
+  <input type="text" id="newProductImage" placeholder="Image URL (optional)" />
+  <button class="admin-save-btn" onclick="addProduct()">Add Product</button>
+</section>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>

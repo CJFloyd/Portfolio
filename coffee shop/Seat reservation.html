@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Brew Haven Coffee</title>
+  <link rel="stylesheet" href="seat style.css">
+</head>
+<body>
+
+  <button id="navToggle">☰ Menu</button>
+
+  <div class="sidebar" id="sidebar">
+    <nav>
+  <ul>
+    <img src="LOGO.png" class="Logo" alt="Daily Grind & Co. Logo" width="150">
+    <li><a href="Main.html">Home</a></li>
+    <li><a href="Seat reservation.html">Reserve a Seat</a></li>
+    <li><a href="takeout.html">Take-Out</a></li>
+    <li><a href="#delivery">Delivery</a></li>
+    <li><a href="My account.html">My Account</a></li>
+  </ul>
+</nav>
+  </div>
+
+  <div class="main">
+    <div class="header">
+      <h1>Daily Grind & Co.
+</h1>
+      <p>Fueling Your Day, One Cup at a Time.</p>
+    </div>
+
+    
+  </div>
+<section class="seat-selection">
+  <h2>Pick Your Favorite Spot</h2>
+  <div class="seats">
+    <img src="seat logo.png" class="seat" data-seat="Window Seat 1" alt="Seat 1">
+    <img src="seat logo.png" class="seat" data-seat="Window Seat 2" alt="Seat 2">
+    <img src="seat logo.png" class="seat" data-seat="Corner Table 1" alt="Seat 3">
+    <img src="seat logo.png" class="seat" data-seat="Corner Table 2" alt="Seat 4">
+    <img src="seat logo.png" class="seat" data-seat="Outdoor Table 1" alt="Seat 5">
+    <img src="seat logo.png" class="seat" data-seat="Outdoor Table 2" alt="Seat 6">
+    <img src="seat logo.png" class="seat" data-seat="High Stool 1" alt="Seat 7">
+    <img src="seat logo.png" class="seat" data-seat="High Stool 2" alt="Seat 8">
+  </div>
+
+  <button id="reserveBtn" class="Reservebtn" disabled>Reserve Selected Seat</button>
+</section>
+
+<!-- Modal Popup Form -->
+<div id="reservationModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h3>Reserve: <span id="seatLabel"></span></h3>
+    <form id="reservationForm">
+      <input type="hidden" id="selectedSeatInput" name="seat">
+<div class="dateinput">      
+      <label for="resDate">Date:</label>
+      <input type="date" id="resDate" name="date" required>
+</div>    
+<br>  
+<div class="timeinput">
+      <label for="resTime">Time:</label>
+      <input type="time" id="resTime" name="time" required>
+</div>
+<br>
+<div class="nametxt">
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" required>
+</div>
+<br>
+<div class="contacttxt">
+      <label for="contact">Contact Info:</label>
+      <input type="text" id="contact" name="contact" required>
+</div>
+      <button type="submit" class="submit">Confirm Reservation</button>
+      <p><strong>Confirmation Code:</strong> <span id="outputCode"></span></p>
+      <button id="cancelReservation" class="Reservebtn">Cancel Reservation</button>
+
+    </form>
+    
+  </div>
+</div>
+<section id="reservationHistory">
+  <h3>Your Reservation History</h3>
+  <div class="history-list" id="historyList">
+    <!-- Each reservation will appear here -->
+  </div>
+</section>
+
+
+  
+
+  <script src="seat script.js"></script>
+</body>
+</html>

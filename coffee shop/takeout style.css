@@ -1,0 +1,164 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+#navToggle {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  z-index: 1001;
+  background-color: #6f4e37;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -220px;
+  width: 200px;
+  height: 100%;
+  background-color: #b36931;
+  color: white;
+  padding-top: 60px;
+  transition: left 0.3s ease;
+  z-index: 1000;
+}
+
+.sidebar a {
+  display: block;
+  padding: 15px;
+  color: white;
+  text-decoration: none;
+}
+
+.sidebar a:hover {
+  background-color: #6f4e37;
+ 
+}
+
+.sidebar.show {
+  left: 0;
+}
+.main {
+    position: relative;
+    margin-top: -18px;
+    margin-left: 0px;
+    background-color: #c86921;
+    padding: 10px;
+    padding-top: 10px;
+    padding-left: 90px;
+    border-radius: 10px;
+    
+}
+p {
+  font-family: 'Dancing Script', cursive;
+  font-size: 12pxx;
+  
+
+}
+h1 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 34px;
+  font-weight: bold;
+}
+nav ul {
+  list-style-type: none;
+  padding: 0; /* Optional: removes left indentation */
+  margin: 0;  /* Optional: removes default margin */
+}
+.Logo {
+  vertical-align: middle;
+  margin-left: 20px;
+}
+.coffee-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.coffee-card {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background: #fff8f3;
+  padding: 10px;
+  text-align: center;
+  width: 180px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+.coffee-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+.stars {
+  color: gold;
+  margin: 5px 0;
+}
+
+.order-cart {
+  margin-top: 30px;
+  padding: 15px;
+  background: #f7f5f1;
+  border-radius: 10px;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.cart-item {
+  border-bottom: 1px solid #ccc;
+  padding: 10px 0;
+}
+.cancel-btn {
+  background: #d9534f;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 4px 10px;
+  margin-top: 5px;
+  cursor: pointer;
+}
+.cancel-btn:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+#orderHistory {
+  margin: 40px auto;
+  max-width: 600px;
+  background-color: #fff8f3;
+  border: 2px solid #a67c52;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.history-list .history-item {
+  border-bottom: 1px solid #ccc;
+  padding: 15px 0;
+}
+
+.history-list .cancel-btn {
+  background: #d9534f;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 6px 12px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.history-list .cancel-btn:disabled {
+  background-color: #aaa;
+  cursor: not-allowed;
+}
+.cart-total {
+  text-align: right;
+  font-size: 1.2em;
+  font-weight: bold;
+  margin: 10px 0;
+  color: #70452a;
+}

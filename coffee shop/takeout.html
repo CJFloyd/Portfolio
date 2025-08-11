@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Brew Haven Coffee</title>
+  <link rel="stylesheet" href="takeout style.css">
+</head>
+<body>
+
+  <button id="navToggle">☰ Menu</button>
+
+  <div class="sidebar" id="sidebar">
+    <nav>
+      <ul>
+        <img src="LOGO.png" class="Logo" alt="Daily Grind & Co. Logo" width="150">
+        <li><a href="Main.html">Home</a></li>
+        <li><a href="Seat reservation.html">Reserve a Seat</a></li>
+        <li><a href="takeout.html">Take-Out</a></li>
+        <li><a href="#delivery">Delivery</a></li>
+        <li><a href="My account.html">My Account</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="main">
+    <div class="header">
+      <h1>Daily Grind & Co.</h1>
+      <p>Fueling Your Day, One Cup at a Time.</p>
+    </div>
+  </div>
+
+  <section class="coffee-menu">
+    <h2>Our Featured Brews</h2>
+    <div class="coffee-grid" id="coffeeGrid"></div>
+  </section>
+
+  <div id="customModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h3 id="modalTitle">Customize Your Drink</h3>
+      <form id="customForm">
+        <label>Sugar Level:</label>
+        <select id="sugar">
+          <option>Regular</option>
+          <option>Less</option>
+          <option>None</option>
+        </select>
+
+        <label>Size:</label>
+        <select id="size">
+          <option>Small</option>
+          <option>Medium</option>
+          <option>Large</option>
+        </select>
+
+        <label>Quantity:</label>
+        <input type="number" id="quantity" value="1" min="1">
+
+        <label>Special Requests:</label>
+        <textarea id="notes"></textarea>
+
+        <button type="submit" class="Reservebtn">Add to Cart</button>
+      </form>
+    </div>
+  </div>
+
+  <section class="order-cart">
+    <h2>Your Order</h2>
+    <div id="cartList"></div>
+    
+    <div id="cartTotal" class="cart-total">Total: ₱0.00</div>
+    <button id="placeOrder" class="Reservebtn" style="display:none">Place Order</button>
+  </section>
+
+  <section id="orderHistory">
+    <h2>Order History</h2>
+    <div id="historyList" class="history-list"></div>
+  </section>
+
+  <script src="takeout script.js"></script>
+</body>
+</html>

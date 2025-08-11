@@ -1,0 +1,148 @@
+.account-section {
+  max-width: 700px;
+  margin: 40px auto;
+  background: #fff8f3;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.account-info {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.profile-pic {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-right: 15px;
+}
+
+.user-details h3 {
+  margin: 0;
+  font-size: 1.4em;
+  color: #4e2f1e;
+}
+
+.account-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.tab-btn {
+  flex: 1;
+  padding: 10px;
+  background: #dcbba6;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.tab-btn.active {
+  background: #a67c52;
+  color: #fff;
+}
+
+.tab-content {
+  display: block;
+}
+
+.tab-content.hidden {
+  display: none;
+}
+
+.tab-content ul {
+  padding-left: 20px;
+}
+
+.small {
+  font-size: 0.85em;
+  color: #555;
+}
+.setting-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.setting-btn {
+  background: #dcbba6;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.setting-btn:hover {
+  background: #b38d65;
+  color: #fff;
+}
+
+.setting-btn.danger {
+  background: #c4473d;
+  color: #fff;
+}
+.feedback-section {
+  max-width: 600px;
+  margin: 40px auto;
+  background: #fff8f3;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.feedback-section label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.feedback-section select,
+.feedback-section textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.star-rating {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: flex-start;
+  margin-top: 5px;
+}
+
+.star-rating input[type="radio"] {
+  display: none;
+}
+
+.star-rating label {
+  font-size: 1.5em;
+  color: #ccc;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.star-rating input:checked ~ label,
+.star-rating label:hover,
+.star-rating label:hover ~ label {
+  color: #ffb703;
+}
+
+#feedbackList {
+  margin-top: 20px;
+}
+.logout-section {
+  margin-top: 20px;
+  text-align: right;
+}
+
+.setting-btn.danger {
+  background: #c4473d;
+  color: #fff;
+}

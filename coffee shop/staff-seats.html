@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Staff Dashboard | Daily Grind & Co.</title>
+  <link rel="stylesheet" href="staff-seats.css" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <script defer src="staff-seats.js"></script>
+</head>
+<body class="admin-body">
+
+  <header class="admin-header">
+    <img src="LOGO.png" alt="Logo" class="admin-logo" />
+    <h1>Staff Panel</h1>
+    <button id="logoutBtn" class="logout-btn">Logout</button>
+  </header>
+
+  <nav class="admin-nav">
+    <button class="tab-btn active" data-tab="seats">Seat Access</button>
+    <button class="tab-btn" data-tab="takeout">Takeout Orders</button>
+  </nav>
+
+  <main class="admin-main">
+    <section id="seats" class="tab-content active">
+      <h2>Seat Access</h2>
+      <table class="admin-table">
+        <thead>
+          <tr>
+            <th>Seat #</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="seatTableBody"></tbody>
+      </table>
+    </section>
+
+    <section id="takeout" class="tab-content">
+      <h2>Takeout Orders</h2>
+      <table class="admin-table">
+        <thead>
+          <tr>
+            <th>Order ID</th>
+            <th>Items</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="orderTableBody"></tbody>
+      </table>
+    </section>
+  </main>
+
+</body>
+</html>

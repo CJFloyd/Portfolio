@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Brew Haven Coffee</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="account style.css">
+</head>
+<body>
+
+  <button id="navToggle">☰ Menu</button>
+
+  <div class="sidebar" id="sidebar">
+    <nav>
+  <ul>
+    <img src="LOGO.png" class="Logo" alt="Daily Grind & Co. Logo" width="150">
+    <li><a href="Main.html">Home</a></li>
+    <li><a href="Seat reservation.html">Reserve a Seat</a></li>
+    <li><a href="takeout.html">Take-Out</a></li>
+    <li><a href="#delivery">Delivery</a></li>
+    <li><a href="My account.html">My Account</a></li>
+  </ul>
+</nav>
+  </div>
+
+  <div class="main">
+    <div class="header">
+      <h1>Daily Grind & Co.
+</h1>
+      <p>Fueling Your Day, One Cup at a Time.</p>
+    </div>
+
+    
+  </div>
+  <section id="account" class="account-section">
+  <h2>My Account</h2>
+    
+  <div class="account-card">
+    <div class="account-info">
+      <img src="LOGO.png" alt="Profile Picture" class="profile-pic">
+      <div class="user-details">
+        <h3 id="accountName">Althea Reyes</h3>
+        <p>Email: <span id="accountEmail">althea@example.com</span></p>
+        <button id="editInfoBtn">Edit Info</button>
+      </div>
+    </div>
+    <section id="feedback" class="feedback-section">
+  <h2>Leave a Feedback</h2>
+  <form id="feedbackForm">
+    <label for="productSelect">Select Product:</label>
+    <select id="productSelect" required>
+      <option value="" disabled selected>Select a drink</option>
+      <option value="Caramel Latte">Caramel Latte</option>
+      <option value="Espresso">Espresso</option>
+      <option value="Mocha">Mocha</option>
+      <option value="Cold Brew">Cold Brew</option>
+    </select>
+
+    <label>Rating:</label>
+    <div class="star-rating">
+      <input type="radio" name="rating" value="5" id="star5"><label for="star5">★</label>
+      <input type="radio" name="rating" value="4" id="star4"><label for="star4">★</label>
+      <input type="radio" name="rating" value="3" id="star3"><label for="star3">★</label>
+      <input type="radio" name="rating" value="2" id="star2"><label for="star2">★</label>
+      <input type="radio" name="rating" value="1" id="star1"><label for="star1">★</label>
+    </div>
+
+    <label for="message">Your Feedback:</label>
+    <textarea id="message" rows="4" placeholder="Write your thoughts..."></textarea>
+
+    <button type="submit" class="Reservebtn">Submit Feedback</button>
+  </form>
+
+  <div id="feedbackList"></div>
+</section>
+
+    <div class="account-tabs">
+      <button class="tab-btn active" data-tab="orders">📦 Orders</button>
+      <button class="tab-btn" data-tab="reservations">🪑 Reservations</button>
+      <button class="tab-btn" data-tab="favorites">❤️ Favorites</button>
+      <button class="tab-btn" data-tab="settings">⚙️ Settings</button>
+    </div>
+
+    <div class="tab-content" id="orders">
+      <h4>Recent Orders</h4>
+      <ul>
+        <li>☕ Iced Mocha – ₱130</li>
+        <li>☕ Espresso – ₱100</li>
+      </ul>
+    </div>
+
+    <div class="tab-content hidden" id="reservations">
+      <h4>Seat Bookings</h4>
+      <ul>
+        <li>🪑 Window Seat – July 9, 2025</li>
+        <li>🪑 Lounge Couch – July 4, 2025</li>
+      </ul>
+    </div>
+
+    <div class="tab-content hidden" id="favorites">
+      <h4>Favorites</h4>
+      <ul>
+        <li>☕ Caramel Latte</li>
+        <li>☕ Cold Brew</li>
+      </ul>
+    </div>
+
+    <div class="tab-content hidden" id="settings">
+      <h4>Settings</h4>
+      <div class="setting-actions">
+  <button class="setting-btn">Change Email</button>
+  <button class="setting-btn">Change Password</button>
+  <button class="setting-btn danger">Delete Account</button>
+  <div class="logout-section">
+  <button id="logoutBtn" class="setting-btn danger">Logout</button>
+</div>
+</div>
+    </div>
+  </div>
+</section>
+  
+
+  <script src="account.js"></script>
+</body>
+</html>
